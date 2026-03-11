@@ -1,0 +1,147 @@
+/*
+Theme Name: Laborator 2
+Author: Anastasia Levodeanschi
+Description: Tema WordPress creată pentru laborator.
+Version: 1.0
+*/
+
+/* CSS-ul temei începe mai jos */
+
+body {
+background-color: #f5f1e6; /* bej deschis */
+    font-size: 16px;           /* dimensiunea textului */
+    font-family: Arial, sans-serif; /* font pentru întreg site-ul */
+}
+
+h1, h2, h3 {
+    font-size: 1.5em; /* titluri mai mari decât textul normal */
+}
+
+header {
+       background-color: #d9cbb6; /* bej mediu */
+    color: white;
+    padding: 1rem;
+}
+
+.sidebar {
+    background-color: #e0e0e0;
+    padding: 1rem;
+}
+
+footer {
+       background-color: #d9cbb6; /* bej mediu */
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+.comment-list {
+    list-style: none;
+    padding: 0;
+}
+
+.comment-list li {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+/* Autorul comentariului */
+.comment-author {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Data comentariului */
+.comment-meta {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 8px;
+}
+
+/* Textul comentariului */
+.comment-content {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Răspuns la comentariu */
+.reply a {
+    font-size: 14px;
+    color: #8b5e3c;
+    text-decoration: none;
+}
+
+.reply a:hover {
+    text-decoration: underline;
+}
+
+.pagination {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Link-uri generale */
+a {
+    color: #8b5e3c;       /* cafeniu */
+    text-decoration: none; /* fără underline */
+}
+
+a:hover {
+    color: #a67c52;       /* cafeniu mai deschis la hover */
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #6b4a2e;       /* cafeniu mai închis pentru link vizitat */
+}
+
+/* Răspuns la comentariu */
+.reply a {
+    font-size: 14px;
+    color: #8b5e3c;      /* cafeniu */
+    text-decoration: none;
+}
+
+.reply a:hover {
+    color: #a67c52;      /* cafeniu mai deschis la hover */
+    text-decoration: underline;
+}
+
+header h1 a {
+    color: #4b3f2f;
+    text-decoration: none;
+}
+
+header h1 a:hover {
+    color: #7a664f; /* accent hover */
+}
+
+/* Meniu */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 1rem;
+}
+
+nav ul li a {
+    color: #4b3f2f;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+}
+
+nav ul li a:hover {
+    background-color: #cbbfa3;
+    color: #3e3220; }
+
